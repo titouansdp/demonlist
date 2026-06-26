@@ -1,0 +1,482 @@
+[   {
+      "id": 0,
+      "name": "Society",
+      "class": "sct",
+      "image": "assets/society.jpeg",
+      "page": "./pages/tsII.html",
+      "author": "Neomarbilan",
+      "andMore": true,
+      "verifier": {
+        "name": "wPopoff",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=51613",
+        "playerId": 51613,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 1,
+      "name": "Thinking Space II",
+      "class": "tsII",
+      "image": "assets/tsII.jpg",
+      "page": "./pages/tsII.html",
+      "author": "CairoX",
+      "andMore": true,
+      "verifier": {
+        "name": "Zoink",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=53408",
+        "playerId": 53408,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Flamewall",
+      "class": "flm",
+      "image": "assets/flamewall.jpg",
+      "page": null,
+      "author": "Narwall",
+      "andMore": true,
+      "verifier": {
+        "name": "CuatrocientosYT",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=34423",
+        "playerId": 34423,
+        "flag": "assets/espagne.png",
+        "country": "Espagne"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Amethyst",
+      "class": "amt",
+      "image": "assets/amethyst.jpeg",
+      "page": null,
+      "author": "iMist",
+      "andMore": true,
+      "verifier": {
+        "name": "wPopoff",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=51613",
+        "playerId": 51613,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Tidal Wave",
+      "class": "tw",
+      "image": "assets/tidalwave.jpeg",
+      "page": null,
+      "author": "Onilink",
+      "andMore": false,
+      "verifier": {
+        "name": "Zoink",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=53408",
+        "playerId": 53408,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 5,
+      "name": "ORBIT",
+      "class": "orb",
+      "image": "assets/orbit.jpeg",
+      "page": null,
+      "author": "MindCap",
+      "andMore": true,
+      "verifier": {
+        "name": "Zoink",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=53408",
+        "playerId": 53408,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Nullscape",
+      "class": "nlc",
+      "image": "assets/nullscape.jpeg",
+      "page": null,
+      "author": "Kiba",
+      "andMore": true,
+      "verifier": {
+        "name": "Zoink",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=53408",
+        "playerId": 53408,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Quanteuse Processing",
+      "class": "qtp",
+      "image": "assets/quanteuseprocessing.jpeg",
+      "page": null,
+      "author": "Blankb",
+      "coAuthors": ["Renn241"],
+      "andMore": false,
+      "verifier": {
+        "name": "Zoink",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=53408",
+        "playerId": 53408,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 8,
+      "name": "BOOBAWAMBA",
+      "class": "bbw",
+      "image": "assets/boobawamba.jpeg",
+      "page": null,
+      "author": "Akunakunn",
+      "andMore": true,
+      "verifier": {
+        "name": "eastshark",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=50518",
+        "playerId": 50518,
+        "flag": "assets/espagne.png",
+        "country": "Espagne"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Every End",
+      "class": "eve",
+      "image": "assets/everyend.jpeg",
+      "page": null,
+      "author": "Mindcap",
+      "andMore": true,
+      "verifier": {
+        "name": "Hqmy",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=50503",
+        "playerId": 50503,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Penumbral",
+      "class": "pnb",
+      "image": "assets/penumbral.jpeg",
+      "page": null,
+      "author": "cherryteam",
+      "andMore": true,
+      "verifier": {
+        "name": "w3rty",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=54183",
+        "playerId": 54183,
+        "flag": "assets/russie.png",
+        "country": "Russie"
+      }
+    },
+    {
+      "id": 11,
+      "name": "Silent Clubstep",
+      "class": "scp",
+      "image": "assets/silentclubstep.jpeg",
+      "page": null,
+      "author": "TheRealSilent",
+      "andMore": false,
+      "verifier": {
+        "name": "zoe",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=31606",
+        "playerId": 31606,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Ashley Wave Trials",
+      "class": "awt",
+      "image": "assets/ashleywavetrial.jpeg",
+      "page": null,
+      "author": "oddmode",
+      "andMore": false,
+      "verifier": {
+        "name": "Zoink",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=53408",
+        "playerId": 53408,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 13,
+      "name": "andromeda",
+      "class": "and",
+      "image": "assets/andromeda.jpeg",
+      "page": null,
+      "author": "Insxne97",
+      "andMore": false,
+      "verifier": {
+        "name": "Taiago",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=39295",
+        "playerId": 39295,
+        "flag": "assets/portugal.png",
+        "country": "Portugal"
+      }
+    },
+    {
+      "id": 13,
+      "name": "KILLSTEALER",
+      "class": "and",
+      "image": "assets/killstealer.jpeg",
+      "page": null,
+      "author": "rynoxious",
+      "andMore": false,
+      "verifier": {
+        "name": "kloone",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=39295",
+        "playerId": 39295,
+        "flag": "assets/finland.png",
+        "country": "Finland"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Subsuming Vortex",
+      "class": "sbv",
+      "image": "assets/subsumingvortex.jpeg",
+      "page": null,
+      "author": "Volumni",
+      "coAuthors": ["Renn241"],
+      "andMore": false,
+      "verifier": {
+        "name": "Cursed",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=33483",
+        "playerId": 33483,
+        "flag": "assets/uk.png",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 15,
+      "name": "Anathema",
+      "class": "ana",
+      "image": "assets/anathema.jpeg",
+      "page": null,
+      "author": "nikroplays",
+      "andMore": true,
+      "verifier": {
+        "name": "Whizkid05",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=42413",
+        "playerId": 42413,
+        "flag": "assets/uk.png",
+        "country": "nited Kingdom"
+      }
+    },
+    {
+      "id": 16,
+      "name": "Avernus",
+      "class": "ana",
+      "image": "assets/avernus.jpeg",
+      "page": null,
+      "author": "PockeWindfish",
+      "andMore": true,
+      "verifier": {
+        "name": "Zoink",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=53408",
+        "playerId": 53408,
+        "flag": "assets/usa.jpg",
+        "country": "nited Kingdom"
+      }
+    },
+    {
+      "id": 17,
+      "name": "Acheron",
+      "class": "ana",
+      "image": "assets/acheron.jpeg",
+      "page": null,
+      "author": "ryamu",
+      "andMore": true,
+      "verifier": {
+        "name": "Zoink",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=53408",
+        "playerId": 53408,
+        "flag": "assets/usa.jpg",
+        "country": "nited Kingdom"
+      }
+    },
+    {
+      "id": 18,
+      "name": "Spectre",
+      "class": "ana",
+      "image": "assets/spectre.jpeg",
+      "page": null,
+      "author": "xander",
+      "andMore": true,
+      "verifier": {
+        "name": "PersonHuman42",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=42413",
+        "playerId": 42413,
+        "flag": "assets/australia.png",
+        "country": "Australia"
+      }
+    },
+    {
+      "id": 19,
+      "name": "Menace",
+      "class": "ana",
+      "image": "assets/menace.jpeg",
+      "page": null,
+      "author": "Arraegen",
+      "andMore": true,
+      "verifier": {
+        "name": "Whizkid05",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=42413",
+        "playerId": 42413,
+        "flag": "assets/uk.png",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 20,
+      "name": "Abyss of Darkness",
+      "class": "ana",
+      "image": "assets/abyssofdarkness.jpeg",
+      "page": null,
+      "author": "Exen",
+      "andMore": true,
+      "verifier": {
+        "name": "Cursed",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=42413",
+        "playerId": 42413,
+        "flag": "assets/uk.png",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "id": 21,
+      "name": "Deafeted Circles",
+      "class": "ana",
+      "image": "assets/deafetedcircles.jpeg",
+      "page": null,
+      "author": "GQX",
+      "andMore": true,
+      "verifier": {
+        "name": "Zoink",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=53408",
+        "playerId": 53408,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 22,
+      "name": "Tunnel of Despair",
+      "class": "ana",
+      "image": "assets/tunnelofdespaire.jpeg",
+      "page": null,
+      "author": "Exen",
+      "andMore": true,
+      "verifier": {
+        "name": "Zoink",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=53408",
+        "playerId": 53408,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 23,
+      "name": "Kyouky",
+      "class": "ana",
+      "image": "assets/kyouky.jpeg",
+      "page": null,
+      "author": "｛出見塩｝",
+      "andMore": true,
+      "verifier": {
+        "name": "｛出見塩｝",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=42413",
+        "playerId": 42413,
+        "flag": "assets/japon.png",
+        "country": "Japon"
+      }
+    },
+    {
+      "id": 24,
+      "name": "Based after Based",
+      "class": "ana",
+      "image": "assets/basedafterbased.jpeg",
+      "page": null,
+      "author": "Akunakunn",
+      "andMore": true,
+      "verifier": {
+        "name": "DiamonSplash",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=42413",
+        "playerId": 42413,
+        "flag": "assets/usa.jpg",
+        "country": "USA"
+      }
+    },
+    {
+      "id": 23,
+      "name": "Subterminal Point",
+      "class": "ana",
+      "image": "assets/subterminal.jpeg",
+      "page": null,
+      "author": "SyQual",
+      "andMore": true,
+      "verifier": {
+        "name": "PoCle",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=42413",
+        "playerId": 42413,
+        "flag": "assets/coreedusud.png",
+        "country": "Corée du Sud"
+      }
+    },
+    {
+      "id": 23,
+      "name": "Slaughterhouse",
+      "class": "ana",
+      "image": "assets/slaughterhouse.jpeg",
+      "page": null,
+      "author": "icedcave",
+      "andMore": true,
+      "verifier": {
+        "name": "Doggie",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=42413",
+        "playerId": 42413,
+        "flag": "assets/usa.jpg",
+        "country": "Etats-Unis"
+      }
+    },
+    {
+      "id": 23,
+      "name": "KOCMOC",
+      "class": "ana",
+      "image": "assets/kocmoc.jpeg",
+      "page": null,
+      "author": "cherryteam",
+      "andMore": true,
+      "verifier": {
+        "name": "Zoink",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=53408",
+        "playerId": 53408,
+        "flag": "assets/usa.jpg",
+        "country": "Etats-Unis"
+      }
+    },
+    {
+      "id": 23,
+      "name": "The Lightning Rod",
+      "class": "ana",
+      "image": "assets/thelightningrod.jpeg",
+      "page": null,
+      "author": "Lavatrex",
+      "andMore": true,
+      "verifier": {
+        "name": "Lavatrex",
+        "profile": "https://pointercrate.com/demonlist/statsviewer/?player=42413",
+        "playerId": 42413
+       
+      }
+    }
+]

@@ -1,0 +1,156 @@
+body{
+    height: 100vh
+}
+.sct{
+    font-weight: 30px;
+}
+
+.tsII{
+    font-size: 30px;
+    color: #2a303b
+    
+}
+
+.flm{
+    font-size: 30px;
+    color: #ab3405
+}
+
+.amt{
+    font-size: 30px;
+    color: #870aa1
+}
+
+.tw{
+    font-size: 30px;
+    color: #0eb5ed
+}
+
+.orb{
+    font-size: 30px;
+}
+
+.nlc{
+    font-size: 30px;
+    color: #ffffff
+}
+
+.qtp{
+    font-size: 30px;
+    color: #139b0e
+}
+
+.bbw{
+    font-size: 30px;
+    color: #1b5919
+}
+
+.eve{
+    font-size: 30px;
+    color: #0e6277
+}
+
+.pnb{
+    font-size: 30px;
+    color: #9c5d05
+}
+
+.scp{
+    font-size: 30px;
+}
+
+.awt{
+    font-size: 30px;
+    color: #de1f48
+}
+
+.and{
+    font-size: 30px;
+    color: #310675
+}
+
+.sbv{
+    font-size: 30px;
+    color: #067545
+}
+
+.ana{
+    font-size: 30px;
+}
+
+.TSII{
+    font-size: 7em;
+    text-align: center;
+    color: #2a303b
+}
+
+.guillaume{
+    background: linear-gradient(#ffffff, #000000 ) 
+}
+
+.img_tsII{
+    font-size: 25px;
+    background-color: #2a303b;
+    border-radius: 10px;
+    padding: 70px;
+    margin: 200px;
+}
+
+.card{
+    background-color: rgb(224, 213, 213);
+    border: 5px #000000 groove;
+    display : flex;
+    flex-direction: row;
+    box-shadow: 6px 6px 5px 
+}
+.card>img{
+    width: 15em;
+    height: 8em;
+    margin: 30px;
+}
+
+.parent1 {
+    display : flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+.player:hover{
+    text-decoration: underline;
+}
+
+.flag{
+    height: 1em;
+    width: 2em;
+}
+
+.text1{
+    font-size: 2em;
+}
+
+.playerchecklist{
+    text-align: center;
+    text-decoration: underline;
+}
+
+.rules{
+    font-size: 1.5em;
+}
+
+.description{
+    display: flex;
+    align-items: center ;
+}
+
+.descriptionCardText2{
+    height: 2em;
+   
+}
+
+
+
